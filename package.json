@@ -1,0 +1,19 @@
+{
+  "name": "greenhouse-repeat-reject",
+  "version": "1.0.0",
+  "description": "Auto-rejects Greenhouse candidates who re-apply to the same role within 6 months",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "start:compiled": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}
